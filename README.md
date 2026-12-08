@@ -1,0 +1,1 @@
+https://github.com/maxxxymironn/slozhno-sosredotochitsya-ad/
